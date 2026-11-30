@@ -4,4 +4,4 @@
 # it from the installed bundle.
 - insert:
     - id: tool-gate
-      name: 'dsh-tool-gate'
+      name: '@beibingyangliuying/dsh-tool-gate'

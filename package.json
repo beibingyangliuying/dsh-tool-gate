@@ -1,5 +1,5 @@
 {
-  "name": "dsh-tool-gate",
+  "name": "@beibingyangliuying/dsh-tool-gate",
   "version": "0.1.0",
   "description": "Per-preset tool denial for DeepSeek Harness: one settings table maps each agent preset to the tools it must not inherit.",
   "license": "MIT",

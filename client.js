@@ -10,7 +10,7 @@
 // The factory is side-effect free, React comes from the browser module table,
 // and the only state is component state: nothing here needs disposing.
 window.__ModuleLoader__.load({
-  id: 'dsh-tool-gate',
+  id: '@beibingyangliuying/dsh-tool-gate',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -214,7 +214,7 @@ window.__ModuleLoader__.load({
           'div',
           null,
           h('p', { style: muted }, '没有找到 Tool Gate 的设置命名空间。'),
-          h('p', { style: muted }, '请确认 dsh-tool-gate 已作为顶层插件行装载，且其配置字段 rules 标记为 volatile。'),
+          h('p', { style: muted }, '请确认 @beibingyangliuying/dsh-tool-gate 已作为顶层插件行装载，且其配置字段 rules 标记为 volatile。'),
         )
       }
 
