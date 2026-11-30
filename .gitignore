@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Local scratch space (AGENTS.md convention: temp/ is never committed)
+temp/
+
+# Local tool state and editor/OS noise
+.mnemon/
+.DS_Store
+Thumbs.db
+
+# Logs and coverage
+*.log
+coverage/

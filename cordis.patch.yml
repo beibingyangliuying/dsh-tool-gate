@@ -1,0 +1,7 @@
+# Tool Gate bundle: one top-level row owns both the settings page and the
+# engine. The loader entry id is also the settings namespace id, which is how
+# client.js finds its table. Import the package by name so the profile resolves
+# it from the installed bundle.
+- insert:
+    - id: tool-gate
+      name: 'dsh-tool-gate'
